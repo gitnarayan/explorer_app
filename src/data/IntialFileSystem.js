@@ -1,23 +1,26 @@
 
 const initialFileSystem = {
+  id: "root",
   name: "root",
   type: "folder",
   children: [
     {
+      id: "src",
       name: "src",
       type: "folder",
       children: [
-        { name: "App.js", type: "file" },
-        { name: "index.js", type: "file" },
+        { id: "App.js", name: "App.js", type: "file" },
+        { id: "index.js", name: "index.js", type: "file" },
       ],
     },
     {
+      id: "public",
       name: "public",
       type: "folder",
-      children: [{ name: "index.html", type: "file" }],
+      children: [{ id: "index.html", name: "index.html", type: "file" }],
     },
-    { name: "package.json", type: "file" },
-    { name: "README.md", type: "file" },
+    { id: "package.json", name: "package.json", type: "file" },
+    { id: "README.md", name: "README.md", type: "file" },
   ],
 };
 

@@ -1,24 +1,17 @@
-import { useState } from 'react'
-import './App.css'
 import Sidebar from './components/Sidebar.jsx'
 import FileView from './components/FileView.jsx'
 import Toolbar from './components/Toolbar.jsx'
-
-
-
-
-
+import './App.css'
 
 function App() {
   return (
-    <> 
-    <Toolbar/>
     <div className="App">
-      <Sidebar />
-      <FileView />
-      {/* <div>test</div> */}
+      <Toolbar />
+      <div className="app-content">
+        <Sidebar />
+        <FileView />
+      </div>
     </div>
-     </>
   )
 }
 

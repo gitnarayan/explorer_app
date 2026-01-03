@@ -1,16 +1,69 @@
-# React + Vite
+# React File Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern file explorer application built with React, Redux Toolkit, and Vite. This application allows users to navigate through a file system, view files, and perform basic file operations like creating, renaming, and deleting files and folders.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Tree-like Navigation**: Expandable and collapsible directory structure in the sidebar.
+- **File and Folder Operations**: Create, rename, and delete files and folders.
+- **File Viewing**: Open and view file contents in the main area.
+- **Responsive Design**: Works on different screen sizes.
+- **State Management**: Uses Redux Toolkit for efficient state management.
+- **Icons**: Uses React Icons for folder and file representations.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- React 18
+- Redux Toolkit
+- Vite
+- React Icons
+- CSS3
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd react-file-explorer
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and navigate to `http://localhost:5173`
+
+## Usage
+
+- **Navigation**: Click on folders in the sidebar to expand/collapse them.
+- **Select Items**: Click on any file or folder to select it and view details in the main area.
+- **Add Files/Folders**: Select a folder and use the toolbar buttons to add new files or folders.
+- **Rename/Delete**: Select an item and use the rename or delete buttons in the toolbar.
+
+## Project Structure
+
+```
+src/
+ components/
+   ─ Sidebar.jsx
+   ─ TreeNode.jsx
+   ─ FileView.jsx
+   ─ Toolbar.jsx
+── features/
+   ─ fileSystem/
+        fileSystemSlice.jsx
+─ data/
+    IntialFileSystem.js
+─ app/
+   store.js
+ App.jsx
+ main.jsx
+ styles.css
+
+
